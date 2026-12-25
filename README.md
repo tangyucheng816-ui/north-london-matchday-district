@@ -10,6 +10,8 @@ North London: Matchday District is a single-file open-world browser game. Roam a
 
 ```sh
 open index.html
+# or hand in the dossier the grader reads:
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 ---
